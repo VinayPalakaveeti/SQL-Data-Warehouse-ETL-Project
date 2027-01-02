@@ -1,6 +1,6 @@
 # Data Warehouse and Analytics Project
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/maruthi-vinay-kumar-palakaveeti-729244244/) [![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge)](scripts) [![License](https://img.shields.io/badge/License-MIT-2EA043?style=for-the-badge)](LICENSE) [![Built with Data With Baraa](https://img.shields.io/badge/Built_with-Data_With_Baraa-F5B301?style=for-the-badge)](https://github.com/DataWithBaraa/sql-data-warehouse-project)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/maruthi-vinay-kumar-palakaveeti-729244244/) [![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge)](scripts)
 
 A data warehouse in SQL Server that takes raw files from two systems, a CRM and an ERP, and turns them into one clean star schema, ready for analysis.
 
@@ -21,7 +21,7 @@ SQL-Data-Warehouse-ETL-Project/
 └── tests/                  checks the quality of the silver and gold data
 ```
 
-This project follows the data warehouse course by **Baraa Khatib Salkini** ([Data With Baraa](https://www.youtube.com/@datawithbaraa)). The project structure, scripts and dataset come from his course.
+This project follows the data warehouse course by **Baraa Khatib Salkini**. The project structure, scripts and dataset come from [his repository](https://github.com/DataWithBaraa/sql-data-warehouse-project).
 
 <details>
 <summary><b>The 45 chapters of the course</b>: the minute in Baraa's video and the files of each one</summary>
@@ -338,40 +338,9 @@ These insights empower stakeholders with key business metrics, enabling strategi
 
 ---
 
-## 🎓 Learn from Baraa
-
-Thanks to **Baraa Khatib Salkini** for the course, the project structure and the dataset. If you want to build this project too, start with [his video](https://youtu.be/9GVqKuTVANE) and [his repository](https://github.com/DataWithBaraa/sql-data-warehouse-project).
-
-<details>
-<summary><b>All of Baraa's courses and SQL projects</b></summary>
-
-| Course | YouTube | His Academy | Udemy |
-|:--|:--|:--|:--|
-| **SQL** | [Full course](https://youtu.be/SSKVgrwhzus) · [Playlist](https://www.youtube.com/playlist?list=PLNcg_FV9n7qZY_2eAtUzEUulNjTJREhQe) | [Full Package](https://www.datawithbaraa.com/course/sql-full-course-for-beginners) · [Handbook](https://academy.datawithbaraa.com/l/digital_download/1087406/the-sql-handbook) | [SQL Bootcamp](https://www.udemy.com/course/the-complete-sql-bootcamp-30-hours-go-from-zero-to-hero/?referralCode=D20781228C2EB8B98339) · [SQL for Analytics](https://www.udemy.com/course/sql-mastery-for-data-analytics-and-business-intelligence/) |
-| **Python** | [Full course](https://youtu.be/Rq5gJVxz55Q) · [Playlist](https://www.youtube.com/playlist?list=PLNcg_FV9n7qZGfFl2ANI_zISzNp257Lwn) | [Full Package](https://www.datawithbaraa.com/course/the-ultimate-python-mastery) · [Handbook](https://academy.datawithbaraa.com/l/digital_download/998313/the-python-handbook) | [Python Bootcamp](https://www.udemy.com/course/the-complete-python-bootcamp-13hours-go-from-zero-to-hero/?referralCode=776491A4119FF8AF41CA) |
-| **Tableau** | [Full course](https://youtu.be/K3pXnbniUcM) · [Playlist](https://www.youtube.com/playlist?list=PLNcg_FV9n7qZJqrKcUUCWCWPYCrlcVm9v) | [Full Package](https://www.datawithbaraa.com/course/tableau-ultimate-full-course-for-beginners) | [Tableau Course](https://www.udemy.com/course/the-tableau-ultimate-course-from-zero-to-hero/?referralCode=6544726FDC491A6B25EC) · [Chart Masterclass](https://www.udemy.com/course/the-tableau-ultimate-chart-masterclass-63-tableau-charts/) |
-| **Power BI** | [Full course](https://www.youtube.com/playlist?list=PLNcg_FV9n7qZge4KDGqGtqgiuVuhVZWzu) | | |
-| **Databricks** | [Full course](https://www.youtube.com/playlist?list=PLNcg_FV9n7qZWchr-GE5iPPBmOjiffK6O) | | |
-
-### His SQL projects
-
-| Project | YouTube | Materials | Udemy |
-|:--|:--|:--|:--|
-| **Data Warehouse** | [Watch](https://youtu.be/9GVqKuTVANE) | [Repository](https://github.com/DataWithBaraa/sql-data-warehouse-project) | [Building a Modern Data Warehouse](https://www.udemy.com/course/building-a-modern-data-warehouse-data-engineering-bootcamp/) |
-| **Exploratory Data Analysis** | [Watch](https://youtu.be/6cJ5Ji8zSDg) | [Repository](https://github.com/DataWithBaraa/sql-data-analytics-project) | [SQL for Exploratory Data Analysis](https://www.udemy.com/course/sql-for-exploratory-data-analysis-eda-real-world-project/) |
-| **Advanced Data Analytics** | [Watch](https://youtu.be/2jGhQpbzHes) | same repository as above | |
-
-</details>
-
----
-
 ## 🤝 Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/maruthi-vinay-kumar-palakaveeti-729244244/) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VinayPalakaveeti) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:maruthivinay19@gmail.com)
-
-## 📄 License
-
-[MIT](LICENSE). The original project is by Baraa Khatib Salkini, used here with attribution.
 
 ## 🌟 About Me
 
